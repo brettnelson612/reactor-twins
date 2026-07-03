@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Simulation results
+results/
+
+# CMake build artifacts
+build/
+cmake-build-*/
